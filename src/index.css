@@ -1,0 +1,26 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+@import "tailwindcss";
+@plugin "daisyui";
+
+body {
+  font-family: "Poppins", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  background-color: rgb(243, 243, 243);
+}
+
+/* Override daisyUI primary button style */
+.btn-primary {
+  @apply text-white rounded-sm py-2 text-center;
+  @apply bg-gradient-to-r from-[#632EE3] to-[#9F62F2];
+  border: none !important;
+}
+
+/* Hover/active */
+.btn-primary:hover {
+  filter: brightness(1.08);
+}
+.btn-primary:active {
+  filter: brightness(0.96);
+}
